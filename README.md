@@ -7,7 +7,7 @@ discord only waits 3 seconds for a reply. if your command is slow, nofail tells 
 ## install
 
 ```
-pip install git+https://github.com/HanaHamamato/nofail
+pip install git+https://github.com/HanaHamamato/nofail-v0.1
 ```
 
 ## use
